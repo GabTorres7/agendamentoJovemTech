@@ -1,0 +1,36 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@jovemtech.com",
+      "password": "123456"
+    }
+  ],
+  "salas": [
+    {
+      "id": "1",
+      "nome": "Laboratório 01",
+      "imagem": "/sala1.jpg",
+      "descricao": "Sala padrão para aulas práticas, equipada com computadores."
+    },
+    {
+      "id": "2",
+      "nome": "Laboratório 02",
+      "imagem": "/sala2.jpg",
+      "descricao": "Sala multimídia ideal para apresentações e reuniões em grupo."
+    },
+    {
+      "id": "3",
+      "nome": "Caju Working",
+      "imagem": "/cajuWorking.jpeg",
+      "descricao": "Laboratório com computadores para aulas práticas e treinamentos técnicos."
+    },
+    {
+      "id": "4",
+      "nome": "Auditório",
+      "imagem": "/auditorio.jpg",
+      "descricao": "sala para treinamentos técnicos."
+    }
+  ],
+  "reservas": []
+}
